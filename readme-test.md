@@ -18,6 +18,7 @@ Elizabeth Fong
 * Maven (for dependencies)
 
 ## Data Source
+[National Center for Biotechnology Information](ftp://ftp.ncbi.nlm.nih.gov/refseq/release)
 
 ## Algorithm Pseudocode
 
