@@ -6,8 +6,10 @@ Elizabeth Fong
 
 ## Contents  
 * [Background](http://github.com/elizabethfong/SparkSmithWaterman#background)  
+* [Development Tools](http://github.com/elizabethfong/SparkSmithWaterman#development-tools) 
 * [Data Source](http://github.com/elizabethfong/SparkSmithWaterman#data-source)  
-* [Algorithm Pseudocode](http://github.com/elizabethfong/SparkSmithWaterman#algorithm-pseudocode)
+* [Algorithm Pseudocode](http://github.com/elizabethfong/SparkSmithWaterman#algorithm-pseudocode)  
+* [Parallelization](http://github.com/elizabethfong/SparkSmithWaterman#parallelization)
 
 ## Background
 
