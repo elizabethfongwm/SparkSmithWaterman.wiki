@@ -25,6 +25,6 @@ Elizabeth Fong
    // Pseudocode for using Stack to extract sequence  
 
 ## Parallelization  
-### Parallelize Reference Set  
+**Parallelize Reference Set**  
   
-### Parallelize Algorithm  
+**Parallelize Algorithm**  
