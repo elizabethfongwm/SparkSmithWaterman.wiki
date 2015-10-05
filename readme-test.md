@@ -21,5 +21,10 @@ Elizabeth Fong
 [National Center for Biotechnology Information](ftp://ftp.ncbi.nlm.nih.gov/refseq/release)
 
 ## Algorithm Pseudocode
+   // Pseudocode for matrix generation and filling   
+   // Pseudocode for using Stack to extract sequence  
 
 ## Parallelization  
+### Parallelize Reference Set  
+  
+### Parallelize Algorithm  
