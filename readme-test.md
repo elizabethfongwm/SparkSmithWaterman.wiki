@@ -5,14 +5,17 @@ Elizabeth Fong
 [Link to Demo](http://www.slideshare.net/ElizabethWaiMingFong/week-4-53376723)  
 
 ## Contents  
-* [Introduction](http://github.com/elizabethfong/SparkSmithWaterman#introduction)  
 * [Background](http://github.com/elizabethfong/SparkSmithWaterman#background)  
 * [Data Source](http://github.com/elizabethfong/SparkSmithWaterman#data-source)  
 * [Algorithm Pseudocode](http://github.com/elizabethfong/SparkSmithWaterman#algorithm-pseudocode)
 
-## Introduction
-
 ## Background
+
+## Development Tools  
+* Hadoop 2.7.1
+* Apache Spark 1.4.1
+* Java 8  
+* Maven (for dependencies)
 
 ## Data Source
 
