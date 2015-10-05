@@ -5,6 +5,7 @@ Elizabeth Fong
 [Link to Demo](http://www.slideshare.net/ElizabethWaiMingFong/week-4-53376723)  
 
 ## Contents  
+* [Introduction](http://github.com/elizabethfong/SparkSmithWaterman#Introduction)
 
 ## Introduction
 
