@@ -5,9 +5,10 @@ Elizabeth Fong
 [Link to Demo](http://www.slideshare.net/ElizabethWaiMingFong/week-4-53376723)  
 
 ## Contents  
-* [Introduction](http://github.com/elizabethfong/SparkSmithWaterman#Introduction)  
-* [Background](http://github.com/elizabethfong/SparkSmithWaterman#Background)  
-* [Data Source](http://github.com/elizabethfong/SparkSmithWaterman#Data-Source)
+* [Introduction](http://github.com/elizabethfong/SparkSmithWaterman#introduction)  
+* [Background](http://github.com/elizabethfong/SparkSmithWaterman#background)  
+* [Data Source](http://github.com/elizabethfong/SparkSmithWaterman#data-source)  
+* [Algorithm Pseudocode](http://github.com/elizabethfong/SparkSmithWaterman#algorithm-pseudocode)
 
 ## Introduction
 
@@ -15,4 +16,6 @@ Elizabeth Fong
 
 ## Data Source
 
-## 
+## Algorithm Pseudocode
+
+## Parallelization  
