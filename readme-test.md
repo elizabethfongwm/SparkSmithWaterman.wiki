@@ -1,6 +1,4 @@
-# SparkSmithWaterman
-###Smith-Waterman Algorithm for Spark  
-
+# Smith-Waterman Algorithm for Spark  
 Elizabeth Fong  
 Insight Data Engineering, NYC, September - October 2015  
 
