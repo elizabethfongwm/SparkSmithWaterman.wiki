@@ -1,5 +1,5 @@
 # SparkSmithWaterman
-###Smith-Waterman Genomic Alignment Algorithm for Spark  
+###Smith-Waterman Algorithm for Spark  
   
 Elizabeth Fong  
 Insight Data Engineering, September - October 2015  
