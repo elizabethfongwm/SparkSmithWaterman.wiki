@@ -141,6 +141,7 @@ Elizabeth Fong
         maxScore = pairRDD.maxKey()
         List optimalSequences = pairRDD.lookup(maxScore)
         
+        // return
         return optimalSequences
 
 **Pseudocode - Map Function**
