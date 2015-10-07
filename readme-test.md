@@ -31,7 +31,7 @@ Elizabeth Fong
    // Pseudocode for matrix generation and filling   
    // Pseudocode for using Stack to extract sequence  
 
-    `Given: String s1 with length m , String s2 with length n
+    Given: String s1 with length m , String s2 with length n
     
         // initialize matrix, M
         
@@ -69,7 +69,7 @@ Elizabeth Fong
                 M[i][j] = max
         
         // return completed matrix
-        return M`
+        return M
 
 
 ## Parallelization  
