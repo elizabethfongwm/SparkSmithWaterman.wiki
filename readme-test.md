@@ -206,7 +206,54 @@ Elizabeth Fong
 
 **Smith-Waterman Algorithm**
 
-    Given: List of reference sequences, refs (has m sequences)  
-    Given: List of reads of an input (has n reads)
+    Given: String ref (length m), String read (length n) 
+        
+        // initialize matrix M (above)
+        
+        // MATRIX FILLING
+        // treat each diagonal row of cells as a list
+        List current = top left cell
+        List children = next diagonal row
+        List grandchildren = next diagonal row
+        
+        SparkContext sc = new SparkContext()
+        
+        // repeat for each list until matrix is filled
+        while( list != null )
+        
+            // parallelize and map each cell in the current list
+            // map function: calculate the cell score for each cell
+            rdd = sc.parallelize( list )
+            rdd = rdd.map( calculateCellScore() )
+            
+            // reduce step: each cell broadcast its score to S,E,SE cells
+            // each cell broadcasts to at most 3 cells
+            // S,E cells - in children list
+            // SE cell - in grandchildren list
+            List cells = rdd.collect()
+            
+            for( cell : cells )
+                M[i][j] = cell.score
+                cell.broadcastScore()
+            
+            // update lists
+            list = children
+            children = grandchildren
+            grandchildren = getNextList()    // may be null
         
         
+        // GET OPTIMAL ALIGNMENTS
+        // get list of starting cells
+        startingCells = list of cells with maximum score
+        
+        // parallelize and map each starting cell
+        // map function: find each optimal alignment (above)
+        rdd = sc.parallelize( startingCells )
+        rdd = rdd.map( getOptimalAlignments() )
+        
+        // reduce step: add optimal alignments to a list
+        List opt = rdd.reduce( addAlignmentsToList() )
+        
+        
+        // RETURN: maximum score and optimal alignments
+        return { M.maxScore , opt }
