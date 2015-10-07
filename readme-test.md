@@ -56,9 +56,9 @@ Elizabeth Fong
                 base1 = s1[j-1]
                 base2 = s2[i-1]
                 
-                if( base1 == base2 )    // match
+                if( base1 == base2 )              // match
                     alignmentScore = matchScore
-                else
+                else                              // mismatch
                     alignmentScore = mismatchScore
                 
                 score = M[i-1][j-1] + alignmentScore
