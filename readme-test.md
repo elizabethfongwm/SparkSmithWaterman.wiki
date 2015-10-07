@@ -122,9 +122,11 @@ Elizabeth Fong
     
 
 ## Parallelization  
-**Parallelize Reference Set - Pseudocode**  
+**Parallelize Reference Set**  
 * Faster
 * Uses up a lot of memory
+
+_Pseudocode - General Method_ 
 
     Given: List of reference sequences, refs (has m sequences)  
     Given: List of reads of an input (has n reads)
@@ -134,6 +136,8 @@ Elizabeth Fong
         // parallelize and map reference sequences
         rdd = sc.parallelize( refs )
         rdd = rdd.map( mapFunction() )
+
+_Pseudocode - Map Function_
 
     // Map Function
     
