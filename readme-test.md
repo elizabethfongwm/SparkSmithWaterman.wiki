@@ -74,42 +74,52 @@ Elizabeth Fong
 
     Given: Matrix M, String s1 with length m , String s2 with length n
     
-    // find cells with the maximum score
-    startingCells = list of cells with maximum score
-    
-    // find optimal alignment for each starting cell
-    optimalAlignments = list of optimal alignments, initially empty
-    
-    for( cell : startingCells )
+        // find cells with the maximum score
+        startingCells = list of cells with maximum score
         
-        Stack stack = initially empty stack for keeping track of which cells are in the alignment
-        i,j = coordinates of cell
+        // find optimal alignment for each starting cell
+        optimalAlignments = list of optimal alignments, initially empty
         
-        while( cell.score > 0 )
+        for( cell : startingCells )
             
-            // alignment score - max score was from NW cell
-            if( cell.score is an alignment score )
-                base1 = s1[j-1]
-                base2 = s2[i-1]
-                stack.push( {base1,base2} )
-                i = i-1
-                j = j-1
+            Stack stack = initially empty stack - keeps track of which cells are in the alignment
+            i,j = coordinates of cell
             
-            // insertion score - max score was from north cell
-            else if( cell.score is an insertion score )
-                base1 = GAP
-                base2 = s2[i-1]
-                stack.push( {base1,base2} )
-                i = i-1
+            // backtrack from starting cell to find optimal alignment
+            while( cell.score > 0 )
+                
+                // alignment score - max score was from NW cell
+                if( cell.score is an alignment score )
+                    base1 = s1[j-1]
+                    base2 = s2[i-1]
+                    stack.push( {base1,base2} )
+                    i = i-1
+                    j = j-1
+                
+                // insertion score - max score was from north cell
+                else if( cell.score is an insertion score )
+                    base1 = GAP
+                    base2 = s2[i-1]
+                    stack.push( {base1,base2} )
+                    i = i-1
+                
+                // deletion score - max score was from west cell
+                else
+                    base1 = s1[j-1]
+                    base2 = GAP
+                    stack.push( {base1,base2} )
+                    j = j-1
+                
+            // completed alignments - pop stack to get optimal alignment
+            for( bases : stack )
+                a1 = a1 + bases[0]
+                a2 = a2 + bases[1]
             
-            // deletion score - max score was from west cell
-            else
-                base1 = s1[j-1]
-                base2 = GAP
-                stack.push( {base1,base2} )
-                j = j-1
-            
-        // completed
+            optimalAlignments.add( {a1,a2} )
+        
+        // return optimal alignments
+        return optimalAlignments
+    
 
 ## Parallelization  
 **Parallelize Reference Set**  
