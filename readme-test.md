@@ -202,7 +202,7 @@ Elizabeth Fong
                 optSeqs.add( opt )
         
         // return
-        return {max,optSeqs} 
+        return { max , optSeqs } 
 
 **Smith-Waterman Algorithm**
 
