@@ -174,10 +174,10 @@ Elizabeth Fong
     Given: List of reference sequences, refs (has m sequences)  
     Given: List of reads of an input (has n reads)
         
-        // get score for each reference sequence
         int max = 0
         List optSeqs = list of optimal sequences and their alignments, empty
         
+        // get score for each reference sequence
         for( ref : refs )
             
             // variables
