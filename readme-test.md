@@ -122,6 +122,21 @@ Elizabeth Fong
     
 
 ## Parallelization  
-**Parallelize Reference Set**  
-  
+**Parallelize Reference Set - Pseudocode**  
+* Faster
+* Uses up a lot of memory
+
+    Given: List of reference sequences, refs (has m sequences)  
+    Given: List of reads of an input (has n reads)
+        
+        SparkContext sc = new SparkContext() 
+        
+        // parallelize and map reference sequences
+        rdd = sc.parallelize( refs )
+        rdd = rdd.map( mapFunction() )
+
+    // Map Function
+    
 **Parallelize Algorithm**  
+* Slower
+* Uses less memory
