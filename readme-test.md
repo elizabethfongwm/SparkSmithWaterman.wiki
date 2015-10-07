@@ -122,11 +122,11 @@ Elizabeth Fong
     
 
 ## Parallelization  
-**Parallelize Reference Set**  
+###Parallelize Reference Set  
 * Faster
 * Uses up a lot of memory
 
-_Pseudocode - General Method_ 
+**Pseudocode - General Method** 
 
     Given: List of reference sequences, refs (has m sequences)  
     Given: List of reads of an input (has n reads)
@@ -135,11 +135,17 @@ _Pseudocode - General Method_
         
         // parallelize and map reference sequences
         rdd = sc.parallelize( refs )
-        rdd = rdd.map( mapFunction() )
+        pairRDD = rdd.map( mapFunction() )    // <K,V> = <score,optimalAlignments>
+        
+        // reduce - get sequence(s) with maximum score
+        maxScore = pairRDD.maxKey()
+        List optimalSequences = pairRDD.lookup(maxScore)
+        
+        return optimalSequences
 
-_Pseudocode - Map Function_
+**Pseudocode - Map Function**
 
-    // Map Function
+    // map function here
     
 **Parallelize Algorithm**  
 * Slower
