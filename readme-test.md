@@ -10,7 +10,7 @@ Elizabeth Fong
 * [Data Source](http://github.com/elizabethfong/SparkSmithWaterman#data-source)  
 * [Algorithm Pseudocode](http://github.com/elizabethfong/SparkSmithWaterman#algorithm-pseudocode)  
 * [Parallelization](http://github.com/elizabethfong/SparkSmithWaterman#parallelization)
-   * sub
+
 ## Background
 The Smith-Waterman genetic alignment algorithm is used as a base in many other algorithms, such as the widely-used BLAST algorithm. These algorithms are used to match an input, to a reference set of genomic sequences, to find sequences which best-match the input, and the locations in which the sequences align.  
 
