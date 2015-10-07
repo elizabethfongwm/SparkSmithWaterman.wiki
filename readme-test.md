@@ -29,6 +29,7 @@ Elizabeth Fong
 
 ## Algorithm Pseudocode
 **Matrix Generation and Filling - O(mn)**   
+
     Given: String s1 with length m , String s2 with length n
     
         // initialize matrix, M
