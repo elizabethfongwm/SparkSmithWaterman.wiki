@@ -21,11 +21,11 @@ Elizabeth Fong
 
 ## Data Source
 [National Center for Biotechnology Information](ftp://ftp.ncbi.nlm.nih.gov/refseq/release)
-* total number of files = 518
-* total number of sequences = 12,321,160
-* total number of base pairs = 26,623,169,330
-* mean (average) number of base pairs per sequence = 2,160
-* median number of base pairs per sequence = 1,609
+* total number of files = **518**
+* total number of sequences = **12,321,160**
+* total number of base pairs = **26,623,169,330**
+* mean (average) number of base pairs per sequence = **2,160**
+* median number of base pairs per sequence = **1,609**
 
 ## Algorithm Pseudocode
    // Pseudocode for matrix generation and filling   
