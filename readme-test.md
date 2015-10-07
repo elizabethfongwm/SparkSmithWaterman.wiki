@@ -176,7 +176,7 @@ Elizabeth Fong
         
         // get score for each reference sequence
         int max = 0
-        List optAlignments = list of optimal sequences and their alignments, empty
+        List optSeqs = list of optimal sequences and their alignments, empty
         
         for( ref : refs )
             
@@ -192,6 +192,17 @@ Elizabeth Fong
                 
                 totalScore = totalScore + result.score
                 opt.add( result.optimalAlignments )
+            
+            // update maximum score and optimal sequences
+            if( totalScore > max )
+                max = totalScore
+                optSeqs = opt
+            
+            else if( totalScore == max )
+                optSeqs.add( opt )
+        
+        // return
+        return {max,optSeqs} 
 
 **Smith-Waterman Algorithm**
 
