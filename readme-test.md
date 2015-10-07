@@ -28,9 +28,7 @@ Elizabeth Fong
 * median number of base pairs per sequence = **1,609**
 
 ## Algorithm Pseudocode
-   // Pseudocode for matrix generation and filling   
-   // Pseudocode for using Stack to extract sequence  
-
+**Matrix Generation and Filling - O(mn)**
     Given: String s1 with length m , String s2 with length n
     
         // initialize matrix, M
