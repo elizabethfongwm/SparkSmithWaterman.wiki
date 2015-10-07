@@ -151,7 +151,7 @@ Elizabeth Fong
         
         // variables
         int totalScore = 0 
-        List optimalAlignments = list of optimal alignments, initially empty
+        List optimalAlignments = list of optimal sequences and their alignments, initially empty
         
         // add up score for each read and add optimal alignments to list
         for( read : input )
@@ -168,3 +168,34 @@ Elizabeth Fong
 ###Parallelize Algorithm  
 * Slower
 * Uses less memory
+
+**General Method**
+
+    Given: List of reference sequences, refs (has m sequences)  
+    Given: List of reads of an input (has n reads)
+        
+        // get score for each reference sequence
+        int max = 0
+        List
+        
+        for( ref : refs )
+            
+            // variables
+            int totalScore = 0 
+            List opt = list of optimal sequences and their alignments, init empty
+            
+            // add up all scores for each read, add optimal alignments to list
+            for( read : input )
+            
+                // run parallelized Smith-Waterman algorithm
+                result = smithWaterman( ref , read )
+                
+                totalScore = totalScore + result.score
+                opt.add( result.optimalAlignments )
+
+**Smith-Waterman Algorithm**
+
+    Given: List of reference sequences, refs (has m sequences)  
+    Given: List of reads of an input (has n reads)
+        
+        
