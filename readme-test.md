@@ -82,7 +82,7 @@ Elizabeth Fong
         
         for( cell : startingCells )
             
-            Stack stack = initially empty stack - keep track of cells in the alignment
+            stack = initially empty Stack - keep track of cells in the alignment
             i,j = coordinates of cell
             
             // backtrack from starting cell to find optimal alignment
