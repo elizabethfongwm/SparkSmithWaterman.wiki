@@ -12,6 +12,9 @@ Elizabeth Fong
 * [Parallelization](http://github.com/elizabethfong/SparkSmithWaterman#parallelization)
 
 ## Background
+The Smith-Waterman genetic alignment algorithm is used as a base in many other algorithms, such as the widely-used BLAST algorithm. These algorithms are used to match an input, to a reference set of genomic sequences, to find sequences which best-match the input, and the locations in which the sequences align.  
+
+The input may be in a variety of file formats, one of which is the FASTA format, where an input sequence is broken up into multiple smaller sequences, called reads. Each read is compared to the reference set and the results are combined to find the reference sequence with the best match.
 
 ## Development Tools  
 * Hadoop 2.7.1
