@@ -151,7 +151,7 @@ Elizabeth Fong
         
         // variables
         int totalScore = 0 
-        List optimalAlignments = list of optimal sequences and their alignments, empty
+        List optimalAlignments = list of optimal sequences & their alignments, empty
         
         // add up score for each read and add optimal alignments to list
         for( read : input )
@@ -176,7 +176,7 @@ Elizabeth Fong
         
         // get score for each reference sequence
         int max = 0
-        List
+        List optAlignments = list of optimal sequences and their alignments, empty
         
         for( ref : refs )
             
