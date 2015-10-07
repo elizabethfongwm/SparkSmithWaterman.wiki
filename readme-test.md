@@ -204,7 +204,7 @@ Elizabeth Fong
         // return
         return { max , optSeqs } 
 
-**Smith-Waterman Algorithm**
+**Parallelized Smith-Waterman Algorithm**
 
     Given: String ref (length m), String read (length n) 
         
