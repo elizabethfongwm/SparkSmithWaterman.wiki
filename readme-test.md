@@ -153,6 +153,7 @@ Elizabeth Fong
         int totalScore = 0 
         List optimalAlignments = list of optimal alignments, initially empty
         
+        // add up score for each read and add optimal alignments to list
         for( read : input )
             
             // run Smith-Waterman algorithm (non-parallelized)
