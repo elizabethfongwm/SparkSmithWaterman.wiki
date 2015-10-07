@@ -145,8 +145,24 @@ Elizabeth Fong
 
 **Pseudocode - Map Function**
 
-    // map function here
-    
-**Parallelize Algorithm**  
+    Given: List of reference sequences, refs (has m sequences)  
+    Given: List of reads of an input (has n reads)
+        
+        // variables
+        int totalScore = 0 
+        List optimalAlignments = list of optimal alignments, initially empty
+        
+        for( read : input )
+            
+            // run Smith-Waterman algorithm (non-parallelized)
+            result = smithWaterman( ref , read )
+            
+            totalScore = totalScore + result.score
+            optimalAlignments.add( result.optimalAlignments )
+        
+        // return <K,V> = <score,optimalAlignments>
+        return { totalScore , optimalAlignments }
+
+###Parallelize Algorithm  
 * Slower
 * Uses less memory
