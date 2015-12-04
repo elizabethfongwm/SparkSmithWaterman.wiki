@@ -29,7 +29,7 @@ The input may be in a variety of file formats, one of which is the FASTA format,
 * Hadoop 2.7.1
 * Apache Spark 1.4.1
 * Java 8  
-* Maven (for dependencies)
+* Apache Maven 3.3 (for dependencies)
 
 ## Data Source
 **[National Center for Biotechnology Information](ftp://ftp.ncbi.nlm.nih.gov/refseq/release)**
