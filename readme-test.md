@@ -42,11 +42,11 @@ The input may be in a variety of file formats, one of which is the FASTA format,
 ## Maven Dependencies
 **Apache Maven 3.3**
 * [Spark Project Core 2.10](http://mvnrepository.com/artifact/org.apache.spark/spark-core_2.10) version 1.4.1
-* [Apache Hadoop Client 2.7.1](http://mvnrepository.com/artifact/org.apache.hadoop/hadoop-client/2.7.1)
+* [Apache Hadoop Client](http://mvnrepository.com/artifact/org.apache.hadoop/hadoop-client/2.7.1) version 2.7.1
 * Amazon AWS Java SDK
-   * [AWS SDK for Java 1.9.0](http://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk)
-   * [S3 1.9.0](http://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk-s3)
-   * [DynamoDB 1.9.0](http://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk-dynamodb)
+   * [AWS SDK for Java](http://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk) version 1.9.0
+   * [Amazon S3](http://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk-s3) version 1.9.0
+   * [DynamoDB](http://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk-dynamodb) version 1.9.0
 
 ## Algorithm Pseudocode
 **Matrix Generation and Filling**   
