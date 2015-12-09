@@ -42,6 +42,7 @@ The input may be in a variety of file formats, one of which is the FASTA format,
 ## Maven Dependencies
 **Apache Maven 3.3**
 * [Spark Project Core 2.10](http://mvnrepository.com/artifact/org.apache.spark/spark-core_2.10) version 1.4.1
+* [Apache Hadoop Client 2.7.1](http://mvnrepository.com/artifact/org.apache.hadoop/hadoop-client/2.7.1)
 * 
 
 ## Algorithm Pseudocode
