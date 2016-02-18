@@ -3,6 +3,7 @@
 - installed oracle java 1.8.0_72 on all nodes in cluster
 - installed emacs on namenode
 - setup ssh config --> access from namenode to all worker nodes easier
+- ActorNotFound error
 
 ## Thursday, 4th February 2016
 - project re-setup
